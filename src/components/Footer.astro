@@ -53,6 +53,10 @@ const columns = [
     label: labels.guides,
     links: [
       { path: PAGES.choresByAge.path, label: isPt ? 'Tarefas por Idade' : isFr ? 'Tâches par Âge' : PAGES.choresByAge.label },
+      {
+        path: PAGES.morningRoutineChartGuide.path,
+        label: isPt ? 'Guia de Rotina Matinal' : isFr ? 'Guide Routine du Matin' : PAGES.morningRoutineChartGuide.label,
+      },
       ...AGE_PAGE_AGES.map((age) => ({ path: agePagePath(age), label: isPt ? `${age} Anos` : isFr ? `${age} Ans` : `Age ${age}` })),
     ],
   },

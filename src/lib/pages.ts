@@ -114,6 +114,16 @@ export const PAGES = {
       'Make a free printable morning routine chart for kids with picture steps — wake up to backpack in 30–45 minutes. Print on Letter or A4, no sign-up.',
     lastmod: '2026-11-26',
   }),
+  morningRoutineChartGuide: page({
+    path: '/free-printable-morning-routine-chart-for-kids/',
+    label: 'Morning Routine Guide',
+    title: 'Morning Routine Chart for Kids: Free Printable with Pictures',
+    h1: 'Morning routine chart for kids: free printable with pictures',
+    description:
+      'Build a free printable morning routine chart for kids with picture steps — wake up to backpack in 30–45 minutes. Print on Letter or A4, no sign-up.',
+    published: '2026-11-29',
+    lastmod: '2026-11-29',
+  }),
   bedtimeRoutineChart: page({
     path: '/bedtime-routine-chart/',
     label: 'Bedtime Routine Chart',

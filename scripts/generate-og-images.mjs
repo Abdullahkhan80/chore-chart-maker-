@@ -45,7 +45,11 @@ const FONT = 'Nunito';
 const TODAY = new Date('2026-10-05T12:00:00Z');
 
 /** Presets for pages that do not open the editor themselves. */
-const EXTRA_PRESETS = { [PAGES.home.path]: 'family', [PAGES.choresByAge.path]: 'age-6' };
+const EXTRA_PRESETS = {
+  [PAGES.home.path]: 'family',
+  [PAGES.choresByAge.path]: 'age-6',
+  [PAGES.morningRoutineChartGuide.path]: 'morning-routine',
+};
 
 const iconCache = new Map();
 function iconDataUri(id) {

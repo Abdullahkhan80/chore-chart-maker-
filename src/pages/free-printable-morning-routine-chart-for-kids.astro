@@ -1,0 +1,249 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+import Faq from '../components/Faq.astro';
+import { PAGES, agePage, pageOgImagePath } from '../lib/pages.ts';
+import { buildArticle, buildFaqPage, type FaqItem } from '../lib/seo.ts';
+
+const page = PAGES.morningRoutineChartGuide;
+
+const article = buildArticle({
+  headline: page.h1,
+  description: page.description,
+  path: page.path,
+  datePublished: page.published,
+  dateModified: page.lastmod,
+  imagePath: pageOgImagePath(page),
+  lang: page.lang,
+});
+
+const faq: FaqItem[] = [
+  {
+    question: 'How many steps belong on a printable morning checklist?',
+    answer:
+      'Five to seven steps work best for most school-age kids, while three- and four-year-olds do better with four or five steps. Keeping the list focused on what must happen before leaving prevents overwhelm and speeds up the morning.',
+  },
+  {
+    question: 'What age is best to start a picture morning schedule?',
+    answer:
+      'Children between ages 3 and 8 get the most value from visual morning charts because they build daily independence without constant verbal prompts. Older kids aged 9 to 11 still benefit from a short list when they need to remember sports gear, instruments, or packed lunches.',
+  },
+  {
+    question: 'Can pre-readers use a visual morning chart without reading?',
+    answer:
+      'Yes. When every task pairs a clear picture icon with a two- or three-word label, children who cannot read yet can see what comes next on their own. Turning on large text makes the drawings easy to spot from across the room.',
+  },
+  {
+    question: 'Should I print my chart on US Letter or A4 paper?',
+    answer:
+      'Pick US Letter in the United States or Canada and A4 in most other countries so the margins match your printer paper without shrinking. Both formats leave plenty of room for picture icons, check boxes, and dry-erase marks.',
+  },
+  {
+    question: 'What should I do if my child ignores or refuses the routine chart?',
+    answer:
+      'Walk through the steps side by side for the first week so the chart feels supportive rather than like a test. Let your child choose where to hang the page or pick the picture icons, and keep the exact same step order each weekday.',
+  },
+];
+
+const jsonLd = [article, buildFaqPage(faq, page.path)];
+---
+
+<ArticleLayout page={page} jsonLd={jsonLd} ogType="article">
+  <div class="prose-content">
+    <p>
+      A{' '}
+      <a href={PAGES.morningRoutineChart.path}>morning routine chart for kids</a>{' '}
+      turns chaotic school mornings into a clear 5-to-7 step path from waking up to walking out the door with a packed backpack in 30 to 45 minutes. Pairing short task names with simple picture icons lets children see what comes next without waiting for a parent to repeat directions. Every kids morning routine chart printable you build on this site is completely free, needs no sign-up or account, and stays private in your browser with nothing uploaded to a server.
+    </p>
+    <p>
+      This guide explains which morning tasks earn a spot on the page, how to set up picture icons for pre-readers, and how to print a sturdy chart that lasts all school year. Once your plan is ready, jump into the free tool to build and print your custom copy on US Letter or A4 paper.
+    </p>
+
+    <h2>What should be on a morning routine chart for kids?</h2>
+    <p>
+      The best weekday chart covers only the essential habits needed between the alarm and the front door. Aim for five to seven focused steps for elementary kids, or four to five steps for preschoolers. Every extra box adds friction when the clock is ticking.
+    </p>
+    <p>Include the core tasks that happen in the same sequence every school day:</p>
+    <ul>
+      <li>
+        <strong>Wake up and use the bathroom:</strong> Starting with a consistent first step helps sleepy kids shift from bed to upright motion right away.
+      </li>
+      <li>
+        <strong>Get dressed:</strong> Putting on clothes chosen the evening before removes outfit debates before breakfast even starts.
+      </li>
+      <li>
+        <strong>Eat breakfast and clear dishes:</strong> Eating a quick meal and carrying the bowl or cup to the sink closes out kitchen time cleanly.
+      </li>
+      <li>
+        <strong>Brush teeth and hair:</strong> Grouping bathroom hygiene right after breakfast ensures food crumbs and morning bedhead are handled in one stop.
+      </li>
+      <li>
+        <strong>Pack backpack and water bottle:</strong> Placing the homework folder, lunchbox, and filled bottle inside the bag keeps forgotten items to a minimum.
+      </li>
+      <li>
+        <strong>Put on shoes and coat:</strong> Ending right beside the entryway bench signals that your child is fully ready to leave.
+      </li>
+    </ul>
+    <p>
+      Just as important is knowing what to leave off. Skip deep bedroom tidying, vacuuming, folding laundry, or weekend projects on a weekday morning list. Afternoon habits such as{' '}
+      <a href={agePage(5).path}>chores for 5-year-olds</a> or{' '}
+      <a href={agePage(6).path}>chores for 6-year-olds</a> belong on an after-school or weekly grid, not between breakfast and the school bus. Keeping the morning board short is why free printable morning routine charts with pictures work so reliably: kids can see the finish line from step one.
+    </p>
+
+    <h2>Picture steps for kids who cannot read yet</h2>
+    <p>
+      Toddlers, preschoolers, and kindergarteners rely on visual recognition long before they decode written words fluently. On a picture morning routine chart, each row displays a clear, single-object icon—such as a shirt, cereal bowl, toothbrush, backpack, or sneaker—beside two or three simple words.
+    </p>
+    <p>
+      Because the illustration carries the meaning, a four-year-old does not need to ask, "What am I supposed to do now?" They look at the toothbrush icon, walk to the sink, and check off the box. Pairing the icon with large-text labels also supports early literacy because children see the printed phrase every single morning while performing the action.
+    </p>
+    <p>
+      Where you hang the finished page matters almost as much as what is printed on it. Always mount the sheet at your child's eye level—not at adult height on the top half of the refrigerator. Consider the physical starting point of the morning:
+    </p>
+    <ul>
+      <li>
+        <strong>Bedroom door or closet:</strong> Ideal if getting dressed and making the bed are the hardest hurdles right after waking up.
+      </li>
+      <li>
+        <strong>Bathroom wall or mirror edge:</strong> Great when brushing teeth, washing hands, and fixing hair tend to get skipped.
+      </li>
+      <li>
+        <strong>Front hallway or mudroom:</strong> Useful as a final launch-pad check so backpacks, water bottles, coats, and shoes never get left behind.
+      </li>
+    </ul>
+    <p>
+      If your home has two floors, hang one copy upstairs near the bedroom and a second copy near the kitchen or entryway so your child never has to run back upstairs just to check what comes next.
+    </p>
+
+    <h2>Worked example: a morning routine chart for a 7-year-old</h2>
+    <p>
+      By age seven, most children can read short two- or three-word labels, tell basic time on a digital clock, and pack their own school bag when items wait in a predictable spot. This 40-minute school-day layout follows a logical walk from bedroom to kitchen to front door:
+    </p>
+    <div class="overflow-x-auto">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Step</th>
+            <th scope="col">What happens</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">7:00</th>
+            <td>Make bed &amp; dress</td>
+            <td>Pull quilt up, put on pre-picked clothes</td>
+          </tr>
+          <tr>
+            <th scope="row">7:10</th>
+            <td>Eat breakfast</td>
+            <td>Eat meal and carry bowl to sink</td>
+          </tr>
+          <tr>
+            <th scope="row">7:25</th>
+            <td>Bathroom hygiene</td>
+            <td>Brush teeth, wash face, brush hair</td>
+          </tr>
+          <tr>
+            <th scope="row">7:30</th>
+            <td>Pack school bag</td>
+            <td>Zip homework folder, lunch, and water bottle</td>
+          </tr>
+          <tr>
+            <th scope="row">7:35</th>
+            <td>Shoes &amp; coat</td>
+            <td>Put on sneakers and wait by door</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Adjust the wake-up minute to match your own bus or drop-off bell while keeping the five steps in this exact order.
+    </p>
+
+    <h2>How to make yours in minutes</h2>
+    <p>
+      When you are ready to turn this plan into a finished sheet for your fridge or hallway, open our free{' '}
+      <a href={PAGES.morningRoutineChart.path}>morning routine chart for kids</a> tool and customize your layout in four quick steps:
+    </p>
+    <ol>
+      <li>
+        <strong>Add your child's name:</strong> Enter a custom title such as "Maya's School Morning" and optionally set your child's age to filter age-suited step ideas.
+      </li>
+      <li>
+        <strong>Pick picture steps in order:</strong> Select built-in illustrated morning tasks or type your own short labels, then drag rows into the exact sequence your family follows.
+      </li>
+      <li>
+        <strong>Choose Letter or A4 and style:</strong> Pick US Letter or A4 paper, choose portrait or landscape orientation, select one of twelve themes, and switch on large text if your child is a pre-reader.
+      </li>
+      <li>
+        <strong>Print or download PDF/PNG:</strong> Print straight from your browser or save a crisp PDF or PNG image to your device—completely free, with zero sign-up and no personal info leaving your browser.
+      </li>
+    </ol>
+    <p>
+      Want evening prep to run smoothly too? Setting out tomorrow's clothes and homework folder as part of a calm{' '}
+      <a href={PAGES.bedtimeRoutineChart.path}>bedtime routine chart</a> easily trims five to ten rushed minutes off the following morning.
+    </p>
+
+    <h2>Printing tips</h2>
+    <p>
+      A few smart print settings make your morning routine chart printable in crisp detail and tough enough to handle sticky fingers every weekday:
+    </p>
+    <ul>
+      <li>
+        <strong>Match your paper size before exporting:</strong> Select US Letter if you print in North America, or A4 elsewhere, so borders and check boxes sit evenly on the sheet without printer scaling.
+      </li>
+      <li>
+        <strong>Turn on the large-text option:</strong> Larger labels and bold picture icons help young kids scan the list from a few steps away without squinting.
+      </li>
+      <li>
+        <strong>Laminate or slide into a clear sleeve:</strong> Running the page through a home laminator or slipping it inside a clear plastic page protector lets your child check off every box with a fine-tip dry-erase marker and wipe it clean each afternoon.
+      </li>
+      <li>
+        <strong>Use ink-saver mode for multiple copies:</strong> If you print separate sheets for two bedrooms and the mudroom, switch on ink saver for clean outlines on bright white paper.
+      </li>
+      <li>
+        <strong>Mount firmly at kid height:</strong> Use painter's tape on painted wood doors, magnetic clips on the fridge, or low removable hooks so the paper does not curl or fall behind furniture.
+      </li>
+    </ul>
+
+    <h2>What to do when mornings still run late</h2>
+    <p>
+      Even with a neat visual board on the wall, some weeks still feel rushed. Instead of scrapping the chart or raising your voice, make three targeted adjustments:
+    </p>
+    <ul>
+      <li>
+        <strong>Start 10 minutes earlier for one week:</strong> Shift wake-up back by just ten minutes for five straight school days. Most morning stress comes from having zero margin when one shoelace knots or milk spills.
+      </li>
+      <li>
+        <strong>Move the hardest step earlier:</strong> If getting dressed or eating breakfast is where your child stalls, place that stubborn task right after waking up while energy and patience are higher—or before screen time or favorite play.
+      </li>
+      <li>
+        <strong>Keep the same 5 steps in the same order:</strong> Resist the urge to add extra reminders or shuffle rows around when you feel behind. Keeping the sequence steady lets habit take over so your child stops negotiating each transition.
+      </li>
+    </ul>
+    <p>
+      You can also set a single visual kitchen timer for the final ten minutes before departure. Letting the timer signal "shoes and coat time" keeps parents out of the nagging role.
+    </p>
+
+    <h2>Mistakes to avoid</h2>
+    <p>
+      When a morning chart stops working after a few days, one of these common setup habits is usually to blame:
+    </p>
+    <ul>
+      <li>
+        <strong>Cramming too many steps onto one page:</strong> A ten-step or twelve-step checklist overwhelms young kids before they even finish breakfast. Keep only the five to seven tasks that must happen before leaving the house.
+      </li>
+      <li>
+        <strong>Changing the chart every day:</strong> Swapping icons, rewriting labels, or reordering steps every few mornings prevents automatic routines from sticking. Test one clean sequence for at least two full weeks before tweaking anything.
+      </li>
+      <li>
+        <strong>Putting steps in the wrong physical order:</strong> Never ask a child to walk from their bedroom to the kitchen for breakfast, back upstairs to get dressed, and then back downstairs for shoes. Arrange rows along the natural path through your home.
+      </li>
+      <li>
+        <strong>Hanging the chart where kids cannot reach it:</strong> If a five- or six-year-old has to climb a chair or ask an adult to check off a box, the chart loses its independence benefit right away.
+      </li>
+    </ul>
+
+    <Faq items={faq} />
+  </div>
+</ArticleLayout>
