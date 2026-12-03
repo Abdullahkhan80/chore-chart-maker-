@@ -84,8 +84,8 @@ export const PAGES = {
     title: 'Reward Chart Maker – Free Printable Reward Charts',
     h1: 'Reward Chart Maker',
     description:
-      'Build a free printable reward chart with sticker boxes, custom goals and rewards for kids. Print on Letter or A4. No sign-up, and nothing you type is uploaded.',
-    lastmod: '2026-11-04',
+      'Make a free printable reward chart for kids with sticker boxes — set a 5–30 sticker goal, pick a prize and print on Letter or A4. No sign-up.',
+    lastmod: '2026-12-03',
   }),
   rewardChartGuide: page({
     path: '/how-to-use-a-reward-chart/',
