@@ -49,6 +49,7 @@ const EXTRA_PRESETS = {
   [PAGES.home.path]: 'family',
   [PAGES.choresByAge.path]: 'age-6',
   [PAGES.morningRoutineChartGuide.path]: 'morning-routine',
+  [PAGES.rewardChartGuide.path]: 'reward',
 };
 
 const iconCache = new Map();

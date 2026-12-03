@@ -1,0 +1,255 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+import Faq from '../components/Faq.astro';
+import { PAGES, agePage, pageOgImagePath } from '../lib/pages.ts';
+import { buildArticle, buildFaqPage, type FaqItem } from '../lib/seo.ts';
+
+const page = PAGES.rewardChartGuide;
+
+const article = buildArticle({
+  headline: page.h1,
+  description: page.description,
+  path: page.path,
+  datePublished: page.published,
+  dateModified: page.lastmod,
+  imagePath: pageOgImagePath(page),
+  lang: page.lang,
+});
+
+const faq: FaqItem[] = [
+  {
+    question: 'What age is best to start a sticker chart?',
+    answer:
+      'Most children are ready around age 2.5 to 3, once they understand cause and effect and enjoy placing stickers on paper. Keep the first track short at 5 boxes so they reach a win within a few days.',
+  },
+  {
+    question: 'How long should one sticker track last?',
+    answer:
+      'Plan for 4 to 14 days for kids under eight, depending on whether you pick a 5-, 10-, or 15-sticker target. After two calm cycles where the habit feels automatic, celebrate and retire the sheet.',
+  },
+  {
+    question: 'Can a teenager or tween use a goal tracker like this?',
+    answer:
+      'Yes, though kids aged 11 and up usually prefer ticking boxes or logging points toward a bigger privilege rather than colorful stickers. A 30-box track works well for month-long goals like music practice or keeping a bedroom clear.',
+  },
+  {
+    question: 'What if my child asks for a prize for every small task?',
+    answer:
+      'Keep everyday manners and basic house rules separate from your sticker track so rewards support only one new skill at a time. Once the track finishes, praise the habit itself and return to normal daily life without adding another prize.',
+  },
+  {
+    question: 'Can I pair a sticker track with a weekly chore schedule?',
+    answer:
+      'Yes—keep steady household jobs on a regular schedule and reserve a sticker track for one stubborn habit that needs extra encouragement. Using two separate pages makes it clear what is expected daily and what earns a milestone.',
+  },
+];
+
+const jsonLd = [article, buildFaqPage(faq, page.path)];
+---
+
+<ArticleLayout page={page} jsonLd={jsonLd} ogType="article">
+  <div class="prose-content">
+    <p>
+      A reward chart turns one daily struggle into a clear visual target: your child completes one agreed habit, adds one sticker to the track, and works toward a small prize chosen together ahead of time. When you print a sheet with 5 to 30 boxes, progress stays concrete and encouraging instead of turning into repeated reminders. Every free printable reward chart you create on this site costs nothing, requires no account or email, and stays completely private in your browser with nothing uploaded to a server.
+    </p>
+    <p>
+      This guide shows you which single habit to pick, how many sticker boxes fit each age, and which prizes keep kids motivated without filling the house with plastic clutter. Once your plan is set, open our{' '}
+      <a href={PAGES.rewardChartMaker.path}>reward chart maker</a>{' '}
+      to print your custom sheet on US Letter or A4 paper in minutes.
+    </p>
+
+    <h2>What is a reward chart, and how does it work?</h2>
+    <p>
+      A sticker chart for kids is a short-term visual tracker built around positive reinforcement rather than reminders or penalties. Instead of asking a child to remember an abstract rule all week, the sheet breaks success into visible daily steps.
+    </p>
+    <p>The method rests on three simple parts:</p>
+    <ul>
+      <li>
+        <strong>One clear habit:</strong> Both parent and child know the exact action that earns a mark, such as putting toys in their bin after dinner.
+      </li>
+      <li>
+        <strong>One sticker per success:</strong> As soon as the habit happens, your child places one sticker or check mark in the next open box.
+      </li>
+      <li>
+        <strong>A prize agreed in advance:</strong> Before day one begins, you pick a clear milestone prize together so your child knows what the finished row unlocks.
+      </li>
+    </ul>
+
+    <h2>Pick one habit — not three</h2>
+    <p>
+      The most common reason a sticker sheet stalls is trying to fix three problems on a single page. When a chart asks a young child to make their bed, brush teeth without stalling, and tidy toys all for one sticker—or splits attention across three competing tracks—the goal feels fuzzy and exhausting.
+    </p>
+    <p>
+      Pick one friction point that happens at a predictable time every day. Good single-habit targets include staying in bed until morning light, hanging up a wet bath towel, putting shoes on the entryway rack, or completing ten minutes of reading practice. When you launch a reward chart for kids around one concrete behavior, your child knows exactly what earns today's sticker.
+    </p>
+    <p>
+      Leave general multi-step routines off the sticker sheet. A sequence of five or six getting-ready tasks belongs on a{' '}
+      <a href={PAGES.morningRoutineChart.path}>morning routine chart for kids</a>{' '}
+      rather than a prize track, and regular household contributions like{' '}
+      <a href={agePage(6).path}>chores for 6-year-olds</a>{' '}
+      belong on a normal weekly grid. Keeping those lists separate prevents kids from expecting a prize just for getting dressed or clearing their plate.
+    </p>
+
+    <h2>How many stickers should the goal be?</h2>
+    <p>
+      Match the length of the sticker track to your child's patience and age. Toddlers need a win within a few days, while elementary kids can stay excited across two to four weeks. Use this guide when choosing between 5 and 30 boxes:
+    </p>
+    <div class="overflow-x-auto">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Age group</th>
+            <th scope="col">Sticker goal</th>
+            <th scope="col">How long it takes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Toddlers (ages 2–3)</th>
+            <td>5 stickers</td>
+            <td>About 3–5 days (once or twice daily)</td>
+          </tr>
+          <tr>
+            <th scope="row">Preschoolers (ages 4–5)</th>
+            <td>10 stickers</td>
+            <td>About 10–14 days (about two weeks)</td>
+          </tr>
+          <tr>
+            <th scope="row">School-age children (ages 6–8)</th>
+            <td>15 stickers</td>
+            <td>About 2–3 weeks on one daily habit</td>
+          </tr>
+          <tr>
+            <th scope="row">Older children (ages 9–14)</th>
+            <td>30 stickers</td>
+            <td>About 1 month (or one full habit cycle)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      If a child has struggled with a habit for months, drop down one tier for the very first sheet. A quick early finish builds momentum for a longer track later.
+    </p>
+
+    <h2>Worked example: a sticker chart for tidying toys every day</h2>
+    <p>
+      For a 6-year-old tidying toys after play, start with a 10-sticker goal instead of 15 so the first milestone lands inside two weeks. Hang the chart on the bedroom door at the child's eye level, right beside the toy shelves. Each evening straight after toys go back into their bins, your child puts one sticker on the next open box toward the shared prize: choosing Friday movie night. If a day is missed, skip that day, do not take a sticker away, and keep the same goal.
+    </p>
+    <div class="overflow-x-auto">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Habit</th>
+            <th scope="col">1</th>
+            <th scope="col">2</th>
+            <th scope="col">3</th>
+            <th scope="col">4</th>
+            <th scope="col">5</th>
+            <th scope="col">6</th>
+            <th scope="col">7</th>
+            <th scope="col">8</th>
+            <th scope="col">9</th>
+            <th scope="col">10</th>
+            <th scope="col">Prize</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Tidy toys after play</th>
+            <td>★</td>
+            <td>★</td>
+            <td>★</td>
+            <td>—</td>
+            <td>★</td>
+            <td>☐</td>
+            <td>☐</td>
+            <td>☐</td>
+            <td>☐</td>
+            <td>☐</td>
+            <td>Choose Friday movie night</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      For daily reading with a school-age child, use the 15-sticker track from the table above. For toddler potty training, pick the 5-sticker track in the table above so success comes within days.
+    </p>
+
+    <h2>How to make yours in minutes</h2>
+    <p>
+      Once you have picked your single habit, box count, and prize, open the free{' '}
+      <a href={PAGES.rewardChartMaker.path}>reward chart maker</a>{' '}
+      and build a print-ready sheet in four quick steps:
+    </p>
+    <ol>
+      <li>
+        <strong>Add your child's name and icon:</strong> Type the child's name or chart title and pick a color and picture avatar—everything stays in your browser with no account needed.
+      </li>
+      <li>
+        <strong>Pick one clear habit:</strong> Select a picture task from the built-in library or type one short, specific goal your child can recognize at a glance.
+      </li>
+      <li>
+        <strong>Set a 5–30 sticker goal and a prize:</strong> Choose 5, 10, 15, or 30 sticker boxes, type the agreed prize in the reward field, and pick a theme plus US Letter or A4 paper.
+      </li>
+      <li>
+        <strong>Print or download PDF/PNG:</strong> Print straight from your browser or save a crisp PDF or PNG image to stick on the bedroom door or fridge, with zero watermarks or sign-ups.
+      </li>
+    </ol>
+
+    <h2>Choosing a prize that actually motivates</h2>
+    <p>
+      The best prizes create shared memories instead of adding cheap clutter to the playroom. Children stay far more excited about time with you than another small plastic novelty that breaks before the weekend ends.
+    </p>
+    <p>Keep these three rules in mind when picking a milestone prize:</p>
+    <ul>
+      <li>
+        <strong>Choose shared experiences over toys:</strong> Picking Friday movie night, baking pancakes on Saturday morning, visiting a new park, playing an extra board game, or staying up fifteen minutes past normal bedtime motivates strongly and costs little or nothing.
+      </li>
+      <li>
+        <strong>Let your child choose with you:</strong> Offer three parent-approved options and let your child pick the winner before day one. Ownership over the target prize doubles buy-in when energy dips midweek.
+      </li>
+      <li>
+        <strong>Keep the prize small for a short goal:</strong> A 5-sticker goal earned in four days pairs well with a small treat—such as choosing dessert, picking the bedtime story, or walking to the playground. Save bigger outings like a trip to the zoo or bowling for 15- or 30-sticker tracks.
+      </li>
+    </ul>
+
+    <h2>What to do when the chart stops working</h2>
+    <p>
+      Even a well-planned sheet sometimes loses steam halfway through week two. When enthusiasm drops, resist lecturing and adjust the setup instead:
+    </p>
+    <ul>
+      <li>
+        <strong>Shorten the goal:</strong> If your child stalls around sticker six on a 15-box sheet, finish the remaining boxes at ten for this round or start the next sheet with a shorter 5- or 10-sticker target so the finish line feels reachable again.
+      </li>
+      <li>
+        <strong>Check the prize is still one they want:</strong> Kids' interests shift fast. Ask calmly whether the agreed prize still sounds fun; if not, swap in a fresh experience before starting the next row, or tweak the layout in the{' '}
+        <a href={PAGES.rewardChartMaker.path}>reward chart maker</a>{' '}
+        and print a clean copy.
+      </li>
+      <li>
+        <strong>Do not add more habits to the same chart:</strong> Bundling a second or third requirement onto an active sheet feels like moving the goalposts and quickly kills trust. Keep the sheet focused on one habit until it finishes.
+      </li>
+    </ul>
+
+    <h2>Mistakes to avoid</h2>
+    <p>
+      Most sticker tracks fail because of a setup mismatch, not because a child refuses to cooperate. Watch out for these four common traps:
+    </p>
+    <ul>
+      <li>
+        <strong>Putting too many habits on one sheet:</strong> Tracking four or five separate behaviors at once dilutes focus and makes daily sticker time feel like an inspection. Stick to one priority habit per sheet.
+      </li>
+      <li>
+        <strong>Setting a goal that takes too long:</strong> Asking a four-year-old to wait thirty days for a single prize is far too abstract. Keep early tracks short enough that the reward arrives while the effort is still fresh.
+      </li>
+      <li>
+        <strong>Taking stickers away for bad behavior:</strong> Never peel off or cross out an earned sticker after an unrelated meltdown. Earned boxes represent work your child already did; removing them turns an encouraging tool into a punishment.
+      </li>
+      <li>
+        <strong>Changing the chart every day:</strong> Rewriting rules, shifting the sticker count, or moving the chart to a new room mid-week resets progress. Keep the rules, location, and target steady through the entire track.
+      </li>
+    </ul>
+
+    <Faq items={faq} />
+  </div>
+</ArticleLayout>

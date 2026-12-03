@@ -87,6 +87,16 @@ export const PAGES = {
       'Build a free printable reward chart with sticker boxes, custom goals and rewards for kids. Print on Letter or A4. No sign-up, and nothing you type is uploaded.',
     lastmod: '2026-11-04',
   }),
+  rewardChartGuide: page({
+    path: '/how-to-use-a-reward-chart/',
+    label: 'Reward Chart Guide',
+    title: 'How to Use a Reward Chart: Sticker Charts That Actually Work',
+    h1: 'How to use a reward chart: sticker charts that actually work',
+    description:
+      'Make a free printable reward chart that works — pick one habit, set a 5–30 sticker goal, choose a prize and print on Letter or A4. No sign-up.',
+    published: '2026-12-03',
+    lastmod: '2026-12-03',
+  }),
   choresByAge: page({
     path: '/chores-for-kids-by-age/',
     label: 'Chores by Age',

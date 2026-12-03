@@ -57,6 +57,10 @@ const columns = [
         path: PAGES.morningRoutineChartGuide.path,
         label: isPt ? 'Guia de Rotina Matinal' : isFr ? 'Guide Routine du Matin' : PAGES.morningRoutineChartGuide.label,
       },
+      {
+        path: PAGES.rewardChartGuide.path,
+        label: isPt ? 'Guia do Quadro de Recompensas' : isFr ? 'Guide Tableau de Récompenses' : PAGES.rewardChartGuide.label,
+      },
       ...AGE_PAGE_AGES.map((age) => ({ path: agePagePath(age), label: isPt ? `${age} Anos` : isFr ? `${age} Ans` : `Age ${age}` })),
     ],
   },
