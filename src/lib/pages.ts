@@ -112,8 +112,8 @@ export const PAGES = {
     title: 'Roommate Chore Chart Maker – Free Printable Schedule',
     h1: 'Roommate chore chart maker',
     description:
-      'Use this free roommate chore chart maker to split housework fairly. Rotate chores weekly, add everyone in the house, then print or share it. No sign-up needed.',
-    lastmod: '2026-11-04',
+      'Make a free printable roommate chore chart — rotate cleaning weekly, split chores fairly between 2–8 housemates, print on Letter or A4. No sign-up.',
+    lastmod: '2026-12-05',
   }),
   morningRoutineChart: page({
     path: '/morning-routine-chart/',

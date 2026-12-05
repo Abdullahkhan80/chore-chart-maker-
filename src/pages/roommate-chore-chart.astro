@@ -29,6 +29,16 @@ const faq: FaqItem[] = [
     answer:
       'Yes. In addition to downloading a clean PDF or PNG for your fridge or hallway, you can click "Copy share link" to send an exact copy into your roommate group chat. Everything stays private in your browser without accounts.',
   },
+  {
+    question: 'How do you split chores fairly between roommates?',
+    answer:
+      'List only shared areas — kitchen, bathroom, living room, trash and recycling — then rotate them weekly so everyone does every zone over four weeks. Agree one deadline, such as Sunday at 7:00 PM, and one swap rule in advance. A chart that rotates is fairer than a fixed list, because nobody keeps the worst job.',
+  },
+  {
+    question: 'What if one roommate works different hours from the rest?',
+    answer:
+      'Give them a zone they can do on their own schedule, such as trash and recycling or the fridge audit, and keep the deadline the same for everyone. Do not exempt anyone — change when they do it, not whether they do it.',
+  },
 ];
 
 const link = 'text-brand underline font-medium';
@@ -100,6 +110,65 @@ const link = 'text-brand underline font-medium';
       <strong>Fridge & pantry audit:</strong> Toss expired leftovers, wipe sticky shelves, and compile a quick grocery list for communal essentials like salt, oil, and dish soap.
     </li>
   </ul>
+
+  <h2>A fair 4-person rotation: who cleans what, week by week</h2>
+  <p>
+    A four-week roommate chore chart rotates each person through every shared area so heavy jobs are distributed evenly across the month.
+  </p>
+  <div class="overflow-x-auto">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Week</th>
+          <th scope="col">Kitchen</th>
+          <th scope="col">Bathroom</th>
+          <th scope="col">Living room &amp; floors</th>
+          <th scope="col">Trash &amp; recycling</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Week 1</td>
+          <td>Housemate A</td>
+          <td>Housemate B</td>
+          <td>Housemate C</td>
+          <td>Housemate D</td>
+        </tr>
+        <tr>
+          <td>Week 2</td>
+          <td>Housemate D</td>
+          <td>Housemate A</td>
+          <td>Housemate B</td>
+          <td>Housemate C</td>
+        </tr>
+        <tr>
+          <td>Week 3</td>
+          <td>Housemate C</td>
+          <td>Housemate D</td>
+          <td>Housemate A</td>
+          <td>Housemate B</td>
+        </tr>
+        <tr>
+          <td>Week 4</td>
+          <td>Housemate B</td>
+          <td>Housemate C</td>
+          <td>Housemate D</td>
+          <td>Housemate A</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    After week 4 the rotation starts again at week 1 — everyone has done every zone once, so nobody is stuck with the bathroom forever.
+  </p>
+
+  <h2>Worked example: splitting cleaning between 4 roommates</h2>
+  <p>
+    Consider four housemates moving into a shared flat with one shared kitchen, one bathroom, a living room, and a hallway. Instead of dividing tasks ad hoc, they open this roommate chore chart generator — also part of the <a href={PAGES.choreChartMaker.path} class={link}>chore chart maker</a> — to build a shared apartment cleaning schedule. Each week, one person takes one zone (kitchen, bathroom, living room and hallway floors, or trash and recycling) and finishes by Sunday at 7:00 PM. If someone is traveling, swaps need the other person's agreement in advance.
+  </p>
+  <p>
+    They print the chore chart for roommates to hang on the fridge or in the hallway where everyone sees it, and share the chart in their group chat using the share link. Before starting, they agree on the rule for a missed week: whoever misses a turn does that zone again the next week, or covers the cleaning supplies that month, rather than letting it slide.
+  </p>
 
   <h2>Four house ground rules that make chore charts work</h2>
   <ol>
