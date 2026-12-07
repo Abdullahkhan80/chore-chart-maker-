@@ -103,8 +103,8 @@ export const PAGES = {
     title: 'Age-Appropriate Chores for Kids: List by Age (2–14)',
     h1: 'Age-appropriate chores for kids, by age',
     description:
-      'A practical list of age-appropriate chores for kids from 2 to 14, with what to expect at each age and tips to get started. Turn any list into a printable chart.',
-    lastmod: '2026-11-04',
+      'Find age-appropriate chores for kids 2 to 14 — what each age can do, how long it takes, and how to start. Turn any age list into a printable chart.',
+    lastmod: '2026-12-07',
   }),
   roommateChoreChart: page({
     path: '/roommate-chore-chart/',

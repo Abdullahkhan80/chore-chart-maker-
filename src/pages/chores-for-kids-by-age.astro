@@ -1,7 +1,8 @@
 ---
 import ArticleLayout from '../layouts/ArticleLayout.astro';
+import Faq from '../components/Faq.astro';
 import { PAGES, AGE_PAGE_AGES, agePage } from '../lib/pages.ts';
-import { buildCanonicalUrl, buildCollectionPage, buildItemList } from '../lib/seo.ts';
+import { buildCanonicalUrl, buildCollectionPage, buildFaqPage, buildItemList, type FaqItem } from '../lib/seo.ts';
 
 const page = PAGES.choresByAge;
 const itemListId = `${buildCanonicalUrl(page.path)}#itemlist`;
@@ -13,6 +14,35 @@ const items = AGE_PAGE_AGES.map((age) => {
     description: p.description,
   };
 });
+
+const faq: FaqItem[] = [
+  {
+    question: 'What chores can a 2 year old do?',
+    answer:
+      'Short, 2 to 3 minute jobs with an adult beside them — put toys in a basket, clothes in the hamper, wipe a spill with a cloth. Keep it to one job at a time.',
+  },
+  {
+    question: 'What chores can a 5 year old do?',
+    answer:
+      'Make the bed, set the table with unbreakable plates, water plants, match socks, and put shoes away. Give two-step instructions and praise the effort.',
+  },
+  {
+    question: 'How many chores should a 7 year old have?',
+    answer:
+      'Three to five daily chores is plenty — for example make the bed, feed a pet, and pack the school bag. A short chart finished every day teaches more than a long one ignored.',
+  },
+  {
+    question: 'What chores can a 10 year old do alone?',
+    answer:
+      'Load and unload the dishwasher, vacuum a room, wipe counters and sinks, fold and put away their own laundry, and take bins to the kerb. Check the result after, do not re-do it in front of them.',
+  },
+  {
+    question: 'When should kids start doing chores?',
+    answer:
+      'Around age 2, with simple imitation jobs beside an adult. Add one new chore at a time as they grow, and keep the chart short enough to finish every day.',
+  },
+];
+
 const collectionJsonLd = [
   buildCollectionPage({
     name: page.label,
@@ -23,6 +53,7 @@ const collectionJsonLd = [
     dateModified: page.lastmod,
   }),
   buildItemList(items, itemListId),
+  buildFaqPage(faq, page.path),
 ];
 ---
 
@@ -131,6 +162,69 @@ const collectionJsonLd = [
       </ul>
     </div>
 
+    <h2 class="text-2xl font-bold text-fg">Chores by age at a glance: what each age can do</h2>
+    <p class="text-muted">
+      Use this quick reference to plan a realistic chore chart by age and match chores for kids by age to their attention span:
+    </p>
+    <div class="overflow-x-auto prose-content">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Age group</th>
+            <th scope="col">Example chores</th>
+            <th scope="col">Time per chore</th>
+            <th scope="col">Supervision</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Ages 2–3</th>
+            <td>Put toys away, clothes in hamper</td>
+            <td>2–3 minutes</td>
+            <td>Adult with them</td>
+          </tr>
+          <tr>
+            <th scope="row">Ages 4–5</th>
+            <td>Make bed, set table, water plants</td>
+            <td>5 minutes</td>
+            <td>Adult nearby</td>
+          </tr>
+          <tr>
+            <th scope="row">Ages 6–7</th>
+            <td>Sweep, feed pets, pack school bag</td>
+            <td>10 minutes</td>
+            <td>Check after</td>
+          </tr>
+          <tr>
+            <th scope="row">Ages 8–10</th>
+            <td>Load dishwasher, vacuum, fold laundry</td>
+            <td>15 minutes</td>
+            <td>Check after</td>
+          </tr>
+          <tr>
+            <th scope="row">Ages 11–14</th>
+            <td>Own laundry, cook a simple meal, mow lawn</td>
+            <td>30 minutes</td>
+            <td>Agree the standard first</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-muted">
+      Start with the shortest time for the age — a chore that takes too long is the one a child gives up on.
+    </p>
+
+    <h2 class="text-2xl font-bold text-fg">Worked example: starting chores with a 6-year-old</h2>
+    <p class="text-muted">
+      Starting a routine with a 6-year-old works best when the list stays short and predictable. Pick 3 chores only from our list of <a href={agePage(6).path} class="text-brand underline font-medium">chores for 6 year olds</a>: make bed, feed the cat, and pack school bag. Set aside 10 minutes after breakfast while energy is still high and before screen time begins.
+    </p>
+    <p class="text-muted">
+      Print a weekly sheet using our free <a href={PAGES.choreChartMaker.path} class="text-brand underline font-medium">chore chart maker</a> — no sign-up is needed, and everything stays private in your browser. Place the chart at eye level on the fridge and give your child one sticker or tick per chore as soon as each job is done.
+    </p>
+    <p class="text-muted">
+      Praise effort, not perfection, so your child stays proud of helping. If a chore is missed on a busy day, simply do it together the next morning and do not take a sticker away. Keeping age-appropriate chores positive helps the habit stick.
+    </p>
+
     <h2 class="text-2xl font-bold text-fg">How to teach chores without power struggles</h2>
     <ul class="space-y-2 text-muted">
       <li>
@@ -178,4 +272,8 @@ const collectionJsonLd = [
       </li>
     </ul>
   </section>
+
+  <div class="prose-content mt-10 border-t border-line pt-8">
+    <Faq items={faq} />
+  </div>
 </ArticleLayout>
