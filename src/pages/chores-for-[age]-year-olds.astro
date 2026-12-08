@@ -449,6 +449,14 @@ const AGE_CONTENT: Record<number, AgeData> = {
         q: 'Should 5-year-olds earn money or an allowance for completing chores?',
         a: 'Many families keep basic personal chores (like making beds and tidying toys) unpaid as ordinary family teamwork. If you wish to teach early coin counting, offer occasional optional bonus projects separate from everyday habits.',
       },
+      {
+        q: 'What is a good first chore chart for a 5-year-old?',
+        a: "A picture chart with 2 or 3 chores only — one picture per chore, with a sticker or tick box beside it. Hang it at your child's eye level, check off each chore straight after it is done, and keep the same 2 or 3 chores for a full week before adding a new one.",
+      },
+      {
+        q: 'Can a 5-year-old help with chores in the kitchen?',
+        a: 'Yes, with safe jobs only: rinse fruit in a colander, set spoons and napkins, and wipe placemats with a damp cloth. Keep knives, hot stove burners, boiling water and chemical cleaners strictly off-limits, and use a sturdy step stool with non-slip footing.',
+      },
     ],
   },
 
@@ -1388,7 +1396,7 @@ function aOrAn(n: number): string {
   return 'a';
 }
 
-const hasFaqPage = content.faqs && content.faqs.length === 5;
+const hasFaqPage = content.faqs && content.faqs.length >= 5;
 const customJsonLd = hasFaqPage ? [article, buildFaqPage(faqItems, page.path)] : undefined;
 ---
 
@@ -1473,6 +1481,34 @@ const customJsonLd = hasFaqPage ? [article, buildFaqPage(faqItems, page.path)] :
     <li><strong>Step 2:</strong> {content.howToTeach.step2}</li>
     <li><strong>Step 3:</strong> {content.howToTeach.step3}</li>
   </ol>
+
+  {age === 5 && (
+    <>
+      <h2>Worked example: one afternoon with a 5-year-old</h2>
+      <p>
+        After school, a simple plan for chores for 5-year-olds keeps the afternoon calm: pick three jobs only—tidy toys, set spoons and napkins at the table, and pack the backpack for tomorrow. Together, those 5-year-old chores take just five to ten minutes total. Hang a printed picture chart at your child’s eye level, showing one picture step per chore.
+      </p>
+      <p>
+        Right after your child finishes a task, let them place one sticker or tick beside it, and praise their effort rather than expecting perfection. If a job is missed on a tiring day, do it together the next day—never take a sticker away and never add extra chores as a penalty. When you are ready to see what comes next or adjust expectations for siblings, browse{' '}
+        <a href={PAGES.choresByAge.path} class="font-semibold text-brand underline">chores for kids by age</a>{' '}
+        for simple ideas across every stage.
+      </p>
+
+      <h2>Turn this list into a printable chart in 3 steps</h2>
+      <p>
+        Building a chore chart for 5 year old routines takes two minutes and stays free and private in your browser, with no sign-up and nothing uploaded. Turn chores for 5 year olds into a visual checklist:
+      </p>
+      <ol class="space-y-2">
+        <li><strong>Step 1:</strong> Pick 2–3 chores from the list above that fit your daily routine.</li>
+        <li>
+          <strong>Step 2:</strong> Open the{' '}
+          <a href={PAGES.choreChartMaker.path} class="font-semibold text-brand underline">chore chart maker</a>{' '}
+          and add them as picture steps.
+        </li>
+        <li><strong>Step 3:</strong> Print it on Letter or A4 paper and hang it where your child can reach it.</li>
+      </ol>
+    </>
+  )}
 
   <h2>Safety and supervision guidance</h2>
   <div class="rounded-xl border border-line bg-surface p-4 text-sm text-muted">

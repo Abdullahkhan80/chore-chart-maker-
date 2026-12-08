@@ -240,7 +240,7 @@ export function agePage(age: number): PageMeta {
     h1: `Chores for ${age}-year-olds`,
     description: `Age-appropriate chores for ${age}-year-olds, with daily and weekly ideas, tips for teaching each job, and a free printable chore chart you can customize.`,
     published: isNew ? DEPLOY_DATE : LAUNCH,
-    lastmod: '2026-11-04',
+    lastmod: age === 5 ? '2026-12-08' : '2026-11-04',
   });
 }
 
