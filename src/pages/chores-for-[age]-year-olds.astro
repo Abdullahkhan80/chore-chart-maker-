@@ -558,6 +558,14 @@ const AGE_CONTENT: Record<number, AgeData> = {
         q: 'Is it appropriate to offer an allowance for chores at age 6?',
         a: 'Many families keep basic everyday chores (room tidying, dishes) unpaid as standard family membership, while offering small pocket money for optional bonus projects to teach early saving and spending habits.',
       },
+      {
+        q: 'What is a good first chore chart for a 6-year-old?',
+        a: 'A simple written checklist with 2 or 3 chores only — short words or picture icons, with a tick box beside each one. Hang it where your child can see it, tick each chore straight after it is done, and keep the same 2 or 3 chores for a full week before adding a new one.',
+      },
+      {
+        q: 'How can I help my 6-year-old remember chores without nagging?',
+        a: 'Use a fixed after-school window, such as straight after the afternoon snack, and the same chart in the same place every day. Check the chart together once, then let your child tick boxes alone. A calm reminder to look at the chart works better than repeating the chore itself.',
+      },
     ],
   },
 
@@ -1504,6 +1512,34 @@ const customJsonLd = hasFaqPage ? [article, buildFaqPage(faqItems, page.path)] :
           <strong>Step 2:</strong> Open the{' '}
           <a href={PAGES.choreChartMaker.path} class="font-semibold text-brand underline">chore chart maker</a>{' '}
           and add them as picture steps.
+        </li>
+        <li><strong>Step 3:</strong> Print it on Letter or A4 paper and hang it where your child can reach it.</li>
+      </ol>
+    </>
+  )}
+
+  {age === 6 && (
+    <>
+      <h2>Worked example: one afternoon with a 6-year-old</h2>
+      <p>
+        After school, a simple routine for chores for 6-year-olds keeps the afternoon calm: pick three jobs only—sort the silverware into the drawer, fold t-shirts, and refill the pet water bowl. Together, those 6-year-old chores take about 10 to 15 minutes total. Hang a printed checklist where your child can see it, with one tick box per chore.
+      </p>
+      <p>
+        Have your child tick each chore straight after it is done, then praise the specific effort—such as saying, "you sorted the spoons so neatly." If a chore is missed on a busy afternoon, do it together the next day instead of nagging. Never redo a task in front of them, and do not add extra chores as a consequence. When you are ready to compare stages or plan for younger and older siblings, check our guide to{' '}
+        <a href={PAGES.choresByAge.path} class="font-semibold text-brand underline">chores for kids by age</a>{' '}
+        for simple ideas across every age group.
+      </p>
+
+      <h2>Turn this list into a printable chart in 3 steps</h2>
+      <p>
+        Building a chore chart for 6 year old routines takes just a few minutes—free, with no sign-up and nothing uploaded to a server. Turn chores for 6 year olds into a clear daily checklist:
+      </p>
+      <ol class="space-y-2">
+        <li><strong>Step 1:</strong> Pick 2–3 chores from the list above that fit your after-school schedule.</li>
+        <li>
+          <strong>Step 2:</strong> Open the{' '}
+          <a href={PAGES.choreChartMaker.path} class="font-semibold text-brand underline">chore chart maker</a>{' '}
+          and add them as written checklist steps.
         </li>
         <li><strong>Step 3:</strong> Print it on Letter or A4 paper and hang it where your child can reach it.</li>
       </ol>
