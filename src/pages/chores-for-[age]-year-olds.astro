@@ -667,6 +667,14 @@ const AGE_CONTENT: Record<number, AgeData> = {
         q: 'What is the best way to handle unfinished or sloppy chores at age 7?',
         a: 'Approach the chore with curiosity rather than criticism. Walk over together and say: "Let us inspect this together. Do you see anything we missed under the table?" Teaching them to notice details independently builds pride and self-regulation.',
       },
+      {
+        q: 'What is a good first chore chart for a 7-year-old?',
+        a: 'A simple weekly chart with 3 chores only — short written steps, with a tick box beside each one. Hang it where your child can see it, tick each chore straight after it is done, and keep the same 3 chores for a full week before adding a new one.',
+      },
+      {
+        q: 'Can a 7-year-old do chores without supervision?',
+        a: 'For familiar jobs like sweeping, packing a lunchbox from pre-prepped items, or grooming a pet, yes — once you have taught the job and checked it together a few times. Stay nearby for anything new, and keep stoves, sharp knives and chemical cleaners out of bounds at this age.',
+      },
     ],
   },
 
@@ -1536,6 +1544,34 @@ const customJsonLd = hasFaqPage ? [article, buildFaqPage(faqItems, page.path)] :
       </p>
       <ol class="space-y-2">
         <li><strong>Step 1:</strong> Pick 2–3 chores from the list above that fit your after-school schedule.</li>
+        <li>
+          <strong>Step 2:</strong> Open the{' '}
+          <a href={PAGES.choreChartMaker.path} class="font-semibold text-brand underline">chore chart maker</a>{' '}
+          and add them as written checklist steps.
+        </li>
+        <li><strong>Step 3:</strong> Print it on Letter or A4 paper and hang it where your child can reach it.</li>
+      </ol>
+    </>
+  )}
+
+  {age === 7 && (
+    <>
+      <h2>Worked example: one afternoon with a 7-year-old</h2>
+      <p>
+        After school, a calm plan for chores for 7-year-olds starts with three jobs only: sweep the kitchen floor, pack tomorrow’s lunchbox from pre-prepped items, and groom the family pet. Together, those 7-year-old chores take 15 to 20 minutes total. Hang a printed weekly chart where your child can see it, with one tick box per chore.
+      </p>
+      <p>
+        Have your child tick each chore straight after it is done, and praise the specific effort, such as saying, "you swept right into the corners." If a job is missed or looks sloppy, walk over and inspect it together, then fix the missed part together. Never redo the chore in front of them, and do not add extra chores as a penalty. When you want to plan for younger or older siblings, browse{' '}
+        <a href={PAGES.choresByAge.path} class="font-semibold text-brand underline">chores for kids by age</a>{' '}
+        for practical ideas at every stage.
+      </p>
+
+      <h2>Turn this list into a printable chart in 3 steps</h2>
+      <p>
+        Making a chore chart for 7 year old routines takes just a couple of minutes, free, with no sign-up and nothing uploaded to a server. Turn chores for 7 year olds into a simple weekly checklist:
+      </p>
+      <ol class="space-y-2">
+        <li><strong>Step 1:</strong> Pick 3 chores from the list above that fit your child’s afternoon schedule.</li>
         <li>
           <strong>Step 2:</strong> Open the{' '}
           <a href={PAGES.choreChartMaker.path} class="font-semibold text-brand underline">chore chart maker</a>{' '}
