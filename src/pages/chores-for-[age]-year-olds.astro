@@ -776,6 +776,14 @@ const AGE_CONTENT: Record<number, AgeData> = {
         q: 'How long should an 8-year-old spend on daily chores?',
         a: 'Start with a few short tasks each day and adjust as needed. Keeping weekday tasks focused prevents chores from encroaching on school homework, outdoor play, and family relaxation.',
       },
+      {
+        q: 'What is a good first chore chart for an 8-year-old?',
+        a: 'A simple weekly chart with 3 chores only — short written steps, with a tick box beside each one. Hang it where your child can see it, tick each chore straight after it is done, and keep the same 3 chores for a full week before adding a new one.',
+      },
+      {
+        q: 'Can an 8-year-old do chores without supervision?',
+        a: 'For familiar jobs like unloading the dishwasher, folding their own laundry, or wiping the bathroom sink, yes — once you have taught the job and checked it together a few times. Stay nearby for cooking or anything new, and keep power tools, ladders and harsh chemical cleaners out of bounds at this age.',
+      },
     ],
   },
 
@@ -1578,6 +1586,34 @@ const customJsonLd = hasFaqPage ? [article, buildFaqPage(faqItems, page.path)] :
           and add them as written checklist steps.
         </li>
         <li><strong>Step 3:</strong> Print it on Letter or A4 paper and hang it where your child can reach it.</li>
+      </ol>
+    </>
+  )}
+
+  {age === 8 && (
+    <>
+      <h2>Worked example: one afternoon with an 8-year-old</h2>
+      <p>
+        After school, a steady plan for chores for 8-year-olds keeps the afternoon simple with three jobs only: unload the clean dishwasher, fold their own laundry and put it in the right drawers, and wipe the bathroom sink and counter. Together, those 8-year-old chores take about 20 minutes total. Hang a printed weekly chart with a short written checklist where your child can see it.
+      </p>
+      <p>
+        Have your child tick each chore straight after it is done, then praise the specific effort—such as saying, "you stacked the plates so the next load fits." If a chore is missed or turns out sloppy, check it together and fix the missed part together. Never redo the job in front of them, and do not add extra chores as a penalty. When you want to adjust expectations for younger or older siblings, browse{' '}
+        <a href={PAGES.choresByAge.path} class="font-semibold text-brand underline">chores for kids by age</a>{' '}
+        for practical ideas across every stage.
+      </p>
+
+      <h2>Turn this list into a printable chart in 3 steps</h2>
+      <p>
+        Building a chore chart for 8 year old routines takes two minutes, stays free with no sign-up, and runs privately in your browser with nothing uploaded. Turn chores for 8 year olds into a simple weekly checklist:
+      </p>
+      <ol class="space-y-2">
+        <li><strong>Step 1:</strong> Pick 3 chores from the list above that fit your after-school routine.</li>
+        <li>
+          <strong>Step 2:</strong> Open the{' '}
+          <a href={PAGES.choreChartMaker.path} class="font-semibold text-brand underline">chore chart maker</a>{' '}
+          and add them as written checklist steps.
+        </li>
+        <li><strong>Step 3:</strong> Print it and hang it where your child can reach it.</li>
       </ol>
     </>
   )}
