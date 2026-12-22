@@ -885,6 +885,14 @@ const AGE_CONTENT: Record<number, AgeData> = {
         q: 'Should 9-year-olds receive an allowance tied to their chores?',
         a: 'Many families keep basic everyday household maintenance (dishes, room, personal laundry) unpaid as shared family teamwork. Offering pocket money for optional bonus chores (like detailing car mats or clearing garden beds) is a great way to teach money management.',
       },
+      {
+        q: 'What is a good first chore chart for a 9-year-old?',
+        a: 'A simple weekly chart with 3 chores only — short written steps, with a tick box beside each one. Hang it where your child can see it, tick each chore straight after it is done, and keep the same 3 chores for a full week before adding a new one.',
+      },
+      {
+        q: 'Can a 9-year-old do chores without supervision?',
+        a: 'For familiar jobs like vacuuming their room, doing their own laundry, or washing dishes, yes — once you have taught the job and checked it together a few times. An adult must stay in the kitchen for any stovetop cooking, and keep lawn mowers, heavy power tools and chemical drain cleaners out of bounds at this age.',
+      },
     ],
   },
 
@@ -1608,6 +1616,34 @@ const customJsonLd = hasFaqPage ? [article, buildFaqPage(faqItems, page.path)] :
       </p>
       <ol class="space-y-2">
         <li><strong>Step 1:</strong> Pick 3 chores from the list above that fit your after-school routine.</li>
+        <li>
+          <strong>Step 2:</strong> Open the{' '}
+          <a href={PAGES.choreChartMaker.path} class="font-semibold text-brand underline">chore chart maker</a>{' '}
+          and add them as written checklist steps.
+        </li>
+        <li><strong>Step 3:</strong> Print it and hang it where your child can reach it.</li>
+      </ol>
+    </>
+  )}
+
+  {age === 9 && (
+    <>
+      <h2>Worked example: one afternoon with a 9-year-old</h2>
+      <p>
+        For a 9-year-old after school, a calm plan for chores for 9-year-olds works best with three chores only: vacuum the bedroom and study area, wash and dry a personal laundry load, and wash and put away the hand-wash dishes. Together, those 9-year-old chores take about 20–25 minutes total. Use a short written checklist on a printed weekly chart hung where your child can see it.
+      </p>
+      <p>
+        Have your child tick each chore straight after it is done, and praise the specific effort—for example, "you vacuumed right out to the doorway." If a chore is missed or turns out sloppy, check it together and fix the missed part together. Do not redo it in front of them, and do not add extra chores. When you want to compare routines across stages or plan for siblings, browse{' '}
+        <a href={PAGES.choresByAge.path} class="font-semibold text-brand underline">chores for kids by age</a>{' '}
+        for practical ideas at every stage.
+      </p>
+
+      <h2>Turn this list into a printable chart in 3 steps</h2>
+      <p>
+        Setting up a chore chart for 9 year old routines takes two minutes—free, with no sign-up, and private in your browser with nothing uploaded. Turn chores for 9 year olds into a simple weekly checklist:
+      </p>
+      <ol class="space-y-2">
+        <li><strong>Step 1:</strong> Pick 3 chores from the list above that fit your after-school schedule.</li>
         <li>
           <strong>Step 2:</strong> Open the{' '}
           <a href={PAGES.choreChartMaker.path} class="font-semibold text-brand underline">chore chart maker</a>{' '}
