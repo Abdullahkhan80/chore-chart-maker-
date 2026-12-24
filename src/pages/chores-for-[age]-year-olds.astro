@@ -994,6 +994,14 @@ const AGE_CONTENT: Record<number, AgeData> = {
         q: 'What life skills are most valuable to teach a 10-year-old?',
         a: 'End-to-end laundry management, preparing two or three simple balanced meals from scratch, and keeping their personal study space organized provide the highest long-term confidence and autonomy.',
       },
+      {
+        q: 'What is a good first chore chart for a 10-year-old?',
+        a: 'A simple weekly chart with 3 chores only — short written steps, with a tick box beside each one. Hang it where your child can see it, tick each chore straight after it is done, and keep the same 3 chores for a full week before adding a new one.',
+      },
+      {
+        q: 'Can a 10-year-old do chores without supervision?',
+        a: 'For familiar jobs like managing their own laundry, vacuuming, or auditing the pantry, yes — once you have taught the job and checked it together a few times. An adult must stay in the house for any cooking with heat or sharp knives, and keep power lawn mowers, high ladders and sole babysitting of infants out of bounds at this age.',
+      },
     ],
   },
 
@@ -1644,6 +1652,34 @@ const customJsonLd = hasFaqPage ? [article, buildFaqPage(faqItems, page.path)] :
       </p>
       <ol class="space-y-2">
         <li><strong>Step 1:</strong> Pick 3 chores from the list above that fit your after-school schedule.</li>
+        <li>
+          <strong>Step 2:</strong> Open the{' '}
+          <a href={PAGES.choreChartMaker.path} class="font-semibold text-brand underline">chore chart maker</a>{' '}
+          and add them as written checklist steps.
+        </li>
+        <li><strong>Step 3:</strong> Print it and hang it where your child can reach it.</li>
+      </ol>
+    </>
+  )}
+
+  {age === 10 && (
+    <>
+      <h2>Worked example: one afternoon with a 10-year-old</h2>
+      <p>
+        For a 10-year-old after school, a practical plan for chores for 10-year-olds focuses on three chores only: fold and put away a clean laundry batch, vacuum the hallway and stairs, and audit the pantry and write the grocery list. Together, those 10-year-old chores take about 25–30 minutes total. Keep them as a short written checklist on a printed weekly chart hung where your child can see it.
+      </p>
+      <p>
+        Ask your child to tick each chore straight after it is done, and praise the specific effort—for instance, "you spotted the milk was nearly out before it ran out." If a chore is missed or looks sloppy, check it together and fix the missed part together. Do not redo it in front of them, and do not add extra chores. To see how expectations shift for younger or older siblings, browse{' '}
+        <a href={PAGES.choresByAge.path} class="font-semibold text-brand underline">chores for kids by age</a>{' '}
+        for clear, practical ideas at every stage.
+      </p>
+
+      <h2>Turn this list into a printable chart in 3 steps</h2>
+      <p>
+        Building a chore chart for 10 year old routines takes just two minutes—free, with no sign-up, and private in your browser with nothing uploaded. Turn chores for 10 year olds into a simple weekly checklist:
+      </p>
+      <ol class="space-y-2">
+        <li><strong>Step 1:</strong> Pick 3 chores from the list above that fit your after-school routine.</li>
         <li>
           <strong>Step 2:</strong> Open the{' '}
           <a href={PAGES.choreChartMaker.path} class="font-semibold text-brand underline">chore chart maker</a>{' '}
